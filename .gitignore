@@ -1,0 +1,136 @@
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+backend/.env
+frontend/.env
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+ENV/
+
+backend/.venv/
+backend/venv/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+*.egg-info/
+.eggs/
+
+# =========================
+# Node
+# =========================
+node_modules/
+frontend/node_modules/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Build Output
+# =========================
+dist/
+build/
+frontend/dist/
+backend/dist/
+
+.vite/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+.history/
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Database
+# =========================
+*.sqlite
+*.sqlite3
+*.db
+
+# MongoDB dumps
+*.bson
+
+# =========================
+# Uploads / Generated Files
+# =========================
+uploads/
+backend/uploads/
+memory/
+
+# =========================
+# Temporary
+# =========================
+*.tmp
+*.temp
+.cache/
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# =========================
+# Secrets
+# =========================
+*.pem
+*.key
+credentials.json
+token.json
+
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Test reports
+test_reports/
+!test_reports/.gitkeep
+
+# Uploads
+uploads/
+backend/uploads/
+
+# Runtime caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log

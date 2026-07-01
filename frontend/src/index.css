@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --bg-base: #0A0A0A;
+    --bg-surface: #121212;
+    --bg-surface-hover: #1A1A1A;
+    --accent: #00E5FF;
+    --accent-hover: #00B8CC;
+    --node-class: #2979FF;
+    --node-method: #FF9100;
+    --node-function: #FF9100;
+    --node-variable: #00E676;
+    --node-file: #D500F9;
+    --edge-default: rgba(255, 255, 255, 0.15);
+    --edge-active: #00E5FF;
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 4%;
+        --foreground: 0 0% 100%;
+        --card: 0 0% 7%;
+        --card-foreground: 0 0% 100%;
+        --popover: 0 0% 7%;
+        --popover-foreground: 0 0% 100%;
+        --primary: 187 100% 50%;
+        --primary-foreground: 0 0% 4%;
+        --secondary: 0 0% 10%;
+        --secondary-foreground: 0 0% 100%;
+        --muted: 0 0% 10%;
+        --muted-foreground: 0 0% 60%;
+        --accent: 0 0% 12%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 4 100% 60%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 0 0% 16%;
+        --input: 0 0% 8%;
+        --ring: 187 100% 50%;
+        --radius: 0.125rem;
+    }
+
+    * { @apply border-border; }
+    html, body, #root {
+        background: var(--bg-base);
+        color: #fff;
+        font-family: 'Inter', system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        min-height: 100%;
+    }
+    body { margin: 0; }
+    h1, h2, h3, h4 { font-family: 'Chivo', sans-serif; letter-spacing: -0.02em; }
+    code, pre, .mono { font-family: 'JetBrains Mono', monospace; }
+}
+
+/* Subtle dot grid background for canvas areas */
+.dot-grid {
+    background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size: 18px 18px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+
+/* React Flow overrides */
+.react-flow__background { background: var(--bg-base); }
+.react-flow__node {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+.react-flow__edge-path { stroke: var(--edge-default); stroke-width: 1.2; }
+.react-flow__edge.selected .react-flow__edge-path,
+.react-flow__edge:hover .react-flow__edge-path { stroke: var(--edge-active); stroke-width: 2; }
+.react-flow__attribution { display: none !important; }
+
+/* Animations */
+@keyframes pulse-accent {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(0, 229, 255, 0.4); }
+    50% { box-shadow: 0 0 0 6px rgba(0, 229, 255, 0); }
+}
+.pulse-accent { animation: pulse-accent 2s infinite; }
+
+.glow-accent { box-shadow: 0 0 12px rgba(0, 229, 255, 0.35); }
